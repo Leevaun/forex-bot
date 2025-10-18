@@ -1,0 +1,29 @@
+{
+  "date": "2025-10-16",
+  "volatility": {
+    "ATR_24h": 1.5,
+    "ADX_24h": 33.6,
+    "condition": "low_vol"
+  },
+  "thresholds": {
+    "low_vol": {
+      "ATR_min": 0.8,
+      "ATR_max": 2.0,
+      "ADX_min": 6
+    },
+    "mod_vol": {
+      "ATR_min": 2.0,
+      "ATR_max": 4.0,
+      "ADX_min": 10
+    },
+    "high_vol": {
+      "ATR_min": 4.0,
+      "ADX_min": 15
+    }
+  },
+  "pairs": [
+    "EUR_USD",
+    "GBP_USD",
+    "AUD_USD"
+  ]
+}
